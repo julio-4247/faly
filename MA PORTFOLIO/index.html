@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falimanana RABESON - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init({
+            publicKey: "TUsGhRUDAQ-WuQ3ie",
+          });
+       })();
+    </script>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-code"></i> FALY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Formation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-3">
+                        <button class="theme-toggle" id="themeToggle">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content" data-aos="fade-right">
+                    <h1>Falimanana RABESON</h1>
+                    <p class="lead mb-4">IT Manager & Développeur Web</p>
+                    <p class="text-white mb-4">Passionné par la gestion des systèmes informatiques et la création de solutions web innovantes</p>
+                    <div>
+                        <a href="#contact" class="btn btn-custom me-3 mb-3">Me Contacter</a>
+                        <a href="sary/CV_IT management et web developpement.pdf" class="btn btn-custom mb-3" download>
+                            <i class="fas fa-download"></i> Télécharger CV
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center" data-aos="fade-left">
+                    <img src="sary/faly.jpg" alt="Falimanana RABESON" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5" id="about">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">À Propos de Moi</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="card-custom p-5" data-aos="fade-up">
+                        <p class="lead text-center mb-4">
+                            IT Manager et Développeur Web passionné par la gestion des systèmes informatiques et la création de sites web. 
+                            Avec une expertise en développement Web et une forte expérience en administration réseau, 
+                            je combine compétences techniques et créativité pour développer des solutions digitales performantes.
+                        </p>
+                        <div class="text-center mt-4">
+                            <div class="row g-4">
+                                <div class="col-md-3 col-6">
+                                    <div class="p-3">
+                                        <h3 class="mb-0" style="color: var(--primary);">5+</h3>
+                                        <small>Projets Réalisés</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-6">
+                                    <div class="p-3">
+                                        <h3 class="mb-0" style="color: var(--primary);">2+</h3>
+                                        <small>Années d'Expérience</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-6">
+                                    <div class="p-3">
+                                        <h3 class="mb-0" style="color: var(--primary);">15+</h3>
+                                        <small>Technologies Maîtrisées</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-6">
+                                    <div class="p-3">
+                                        <h3 class="mb-0" style="color: var(--primary);">100%</h3>
+                                        <small>Satisfaction Client</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="py-5 bg-light" id="experience" style="background: var(--light);">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">Expériences Professionnelles</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-custom p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4 class="text-center mb-3">IT Manager</h4>
+                        <p class="text-center mb-2"><strong>Association Alabri</strong></p>
+                        <p class="text-center text-muted mb-3">2024</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Gestion du réseau et matériel informatique</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Assistance technique aux membres</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Administration serveur Raspberry Pi</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-custom p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Système de Pointage</h4>
+                        <p class="text-center mb-2"><strong>Centre Alabri</strong></p>
+                        <p class="text-center text-muted mb-3">2025</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Développement plateforme de pointage d'élèves</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Interface admin et utilisateur</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Gestion des données en temps réel</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-custom p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Espace de Stockage</h4>
+                        <p class="text-center mb-2"><strong>Centre Alabri</strong></p>
+                        <p class="text-center text-muted mb-3">2025</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Plateforme de stockage en ligne</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Gestion des fichiers et permissions</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Hébergement sur Raspberry Pi</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-custom p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Bibliothèque en Ligne</h4>
+                        <p class="text-center mb-2"><strong>Centre Alabri</strong></p>
+                        <p class="text-center text-muted mb-3">2024-2025</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Gestionnaire de bibliothèque numérique</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Système de prêt et réservation</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Base de données MySQL</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-custom p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Développeur Web</h4>
+                        <p class="text-center mb-2"><strong>Yesikenken.com</strong></p>
+                        <p class="text-center text-muted mb-3">2024</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Site web complet (HTML, CSS, JS, PHP, MySQL)</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Design responsive et moderne</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Mise en ligne et gestion du domaine</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="py-5" id="education">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">Formation & Éducation</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <span class="badge bg-warning text-dark mb-3">2024 </span>
+                        <h4>Formation Développement Web & Numérique</h4>
+                        <p class="mb-2"><strong>Passerelle Numérique Madagascar (PNM)</strong></p>
+                        <ul>
+                            <li>Modules: HTML, CSS, JavaScript, PHP, MySQL</li>
+                            <li>Conception d'interfaces et développement web</li>
+                            <li>Projets pratiques de création de sites web</li>
+                            <li>Formation en éducation financière (MVOLA)</li>
+                            <li>Ateliers de développement personnel</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <span class="badge bg-warning text-dark mb-3">2024</span>
+                        <h4>Diplôme du Baccalauréat</h4>
+                        <p class="mb-2"><strong>Centre ALABRI</strong></p>
+                        <ul>
+                            <li>Participation aux ateliers d'orientation (forum sésame)</li>
+                            <li>Formation en développement personnel</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <span class="badge bg-warning text-dark mb-3">2023</span>
+                        <h4>Certificat en Développement Web</h4>
+                        <p class="mb-2"><strong>Formation en ligne</strong></p>
+                        <ul>
+                            <li>HTML, CSS, JavaScript</li>
+                            <li>Responsive Design</li>
+                            <li>Projets pratiques</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <span class="badge bg-warning text-dark mb-3">2025</span>
+                        <h4>Certificat en IT Management</h4>
+                        <p class="mb-2"><strong>Formation professionnelle</strong></p>
+                        <ul>
+                            <li>Gestion de réseaux informatiques</li>
+                            <li>Administration système</li>
+                            <li>Support technique</li>
+                        </ul>
+                    </div>
+              
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-5 bg-light" id="skills" style="background: var(--light);">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">Compétences Techniques</h2>
+            
+            <!-- Development Skills -->
+            <div class="mb-5" data-aos="fade-up">
+                <h3 class="text-center mb-4">Développement Web</h3>
+                <div class="text-center">
+                    <span class="skill-badge"><i class="fab fa-html5"></i>HTML5</span>
+                    <span class="skill-badge"><i class="fab fa-css3-alt"></i>CSS3</span>
+                    <span class="skill-badge"><i class="fab fa-js"></i>JavaScript</span>
+                    <span class="skill-badge"><i class="fab fa-php"></i>PHP</span>
+                    <span class="skill-badge"><i class="fas fa-database"></i>MySQL</span>
+                    <span class="skill-badge"><i class="fab fa-bootstrap"></i>Bootstrap</span>
+                </div>
+            </div>
+
+            <!-- Network & IT Skills -->
+            <div class="mb-5" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="text-center mb-4">Réseau & Administration</h3>
+                <div class="text-center">
+                    <span class="skill-badge"><i class="fas fa-network-wired"></i>MikroTik</span>
+                    <span class="skill-badge"><i class="fas fa-wifi"></i>Mikhmon</span>
+                    <span class="skill-badge"><i class="fab fa-raspberry-pi"></i>Raspberry Pi</span>
+                    <span class="skill-badge"><i class="fas fa-laptop"></i>Administration Système</span>
+                </div>
+            </div>
+
+            <!-- Design & Tools -->
+            <div class="mb-5" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="text-center mb-4">Design & Outils</h3>
+                <div class="text-center">
+                    <span class="skill-badge"><i class="fab fa-figma"></i>Figma</span>
+                    <span class="skill-badge"><i class="fas fa-palette"></i>Canva</span>
+                    <span class="skill-badge"><i class="fas fa-image"></i>Postermywall</span>
+                </div>
+            </div>
+
+            <!-- Office & Others -->
+            <div class="mb-5" data-aos="fade-up" data-aos-delay="300">
+                <h3 class="text-center mb-4">Bureautique & Autres</h3>
+                <div class="text-center">
+                    <span class="skill-badge"><i class="fas fa-file-word"></i>Suite Office</span>
+                    <span class="skill-badge"><i class="fas fa-keyboard"></i>Dactylographie</span>
+                    <span class="skill-badge"><i class="fas fa-project-diagram"></i>Gestion de Projet</span>
+                    <span class="skill-badge"><i class="fas fa-globe"></i>Gestion Contenu Web</span>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div data-aos="fade-up" data-aos-delay="400">
+                <h3 class="text-center mb-4">Langues</h3>
+                <div class="row justify-content-center g-4">
+                    <div class="col-md-4">
+                        <div class="card-custom p-4 text-center">
+                            <h4>Français</h4>
+                            <p class="mb-0">Niveau B1</p>
+                            <div class="progress mt-3" style="height: 10px;">
+                                <div class="progress-bar" style="width: 70%; background: var(--gradient);"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-custom p-4 text-center">
+                            <h4>Anglais</h4>
+                            <p class="mb-0">Niveau A1</p>
+                            <div class="progress mt-3" style="height: 10px;">
+                                <div class="progress-bar" style="width: 50%; background: var(--gradient);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills -->
+    <section class="py-5" id="soft-skills">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">Compétences Transversales</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-custom p-4 text-center h-100">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5>Travail en Équipe</h5>
+                        <p class="mb-0">Collaboration efficace et communication constructive</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-custom p-4 text-center h-100">
+                        <div class="card-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h5>Gestion de Projet</h5>
+                        <p class="mb-0">Organisation méthodique et respect des délais</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-custom p-4 text-center h-100">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h5>Créativité</h5>
+                        <p class="mb-0">Innovation et résolution créative de problèmes</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-custom p-4 text-center h-100">
+                        <div class="card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h5>Leadership</h5>
+                        <p class="mb-0">Initiative et prise de décision proactive</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-5 bg-light" id="gallery" style="background: var(--light);">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">Galerie Photos</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-4 col-sm-6" data-aos="zoom-in">
+                    <div class="gallery-item">
+                        <img src="sary/FB_IMG_17346913987082292.jpg" alt="Photo 1">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="gallery-item">
+                        <img src="sary/1.jpg" alt="Photo 2">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="gallery-item">
+                        <img src="sary/2.jpg" alt="Photo 3">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="gallery-item">
+                        <img src="sary/FB_IMG_17388344355734756.jpg" alt="Photo 4">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hobbies -->
+            <div class="mt-5">
+                <h3 class="text-center mb-5" data-aos="fade-up">Mes Loisirs & Passions</h3>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                        <div class="card-custom overflow-hidden">
+                            <img src="sary/football.jpg" alt="Football" style="height: 250px; object-fit: cover; width: 100%;">
+                            <div class="p-4">
+                                <h4 class="text-center mb-3"><i class="fas fa-futbol text-warning me-2"></i>Football</h4>
+                                <p class="text-center">Passionné de football depuis l'âge de 10 ans. Le sport d'équipe m'apprend la collaboration et la persévérance.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-custom overflow-hidden">
+                            <img src="sary/spectacle.png" alt="Musique" style="height: 250px; object-fit: cover; width: 100%;">
+                            <div class="p-4">
+                                <h4 class="text-center mb-3"><i class="fas fa-music text-warning me-2"></i>Chant & Percussion</h4>
+                                <p class="text-center">Passionné par le chant rock et la percussion. La musique stimule ma créativité et mon expression artistique.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-custom overflow-hidden">
+                            <img src="sary/volley ball.webp" alt="Volleyball" style="height: 250px; object-fit: cover; width: 100%;">
+                            <div class="p-4">
+                                <h4 class="text-center mb-3"><i class="fas fa-volleyball-ball text-warning me-2"></i>Volleyball</h4>
+                                <p class="text-center">Amateur de volleyball, je pratique ce sport avec enthousiasme pour rester actif et développer l'esprit d'équipe.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5" id="contact">
+        <div class="container py-5">
+            <h2 class="section-title" data-aos="fade-up">Me Contacter</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h5>Email</h5>
+                        <a href="mailto:rabesonfalimananajulia@gmail.com" class="text-decoration-none">
+                            rabesonfalimananajulia@gmail.com
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h5>Téléphone</h5>
+                        <p class="mb-1"><a href="tel:+261331928036" class="text-decoration-none">+261 33 19 280 36</a></p>
+                        <p class="mb-0"><a href="tel:+261389685651" class="text-decoration-none">+261 38 96 856 51</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h5>Localisation</h5>
+                        <p class="mb-0">Ambohidratrimo<br>Antananarivo, Madagascar</p>
+                    </div>
+                </div>
+            </div>
+
+  <section id="contact">
+        <div class="container">
+            <!-- Contact Form -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-custom p-5">
+                        <h3 class="text-center mb-4 text-white">Envoyez-moi un Message</h3>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">Nom Complet</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-white">Objet</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-white">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-custom">
+                                        <i class="fas fa-paper-plane me-2"></i>Envoyer le Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="text-center mb-4">
+                <h3 class="mb-3" style="color: var(--primary);">Falimanana RABESON</h3>
+                <p class="mb-4">IT Manager & Développeur Web</p>
+                <div>
+                    <a href="https://www.facebook.com/profile.php?id=100094537781315" class="social-link" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" class="social-link" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com/login" class="social-link" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com" class="social-link" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.1);">
+            <div class="text-center py-3">
+                <p class="mb-0">© 2025 Falimanana RABESON - Tous droits réservés</p>
+                <p class="mb-0 mt-2">Créé avec passion ❤️ par "Faly"</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="lightboxModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0 position-relative">
+                    <button type="button" class="btn-close position-absolute top-0 end-0 m-3 bg-white" data-bs-dismiss="modal"></button>
+                    <img src="" id="lightboxImage" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
